@@ -1,1 +1,1 @@
-Here You Will Be Able To Read Real Ghost Stories Witnessed From Real People.
+Here you will be able to read Real Ghost Stories witnessed from real people.
