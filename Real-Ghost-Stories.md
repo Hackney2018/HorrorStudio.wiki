@@ -1,1 +1,0 @@
-Here you will be able to read Real Ghost Stories witnessed from real people.
